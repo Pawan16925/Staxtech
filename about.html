@@ -3,238 +3,873 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us - StaxTech | Building the Future of Tech</title>
-
-      <!-- Favicon and Theme Color -->
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-       <!-- Google AdSense -->
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9005733002223091"
-     crossorigin="anonymous"></script>
-    <meta name="description" content="StaxTech is an Indian technology startup creating smart digital solutions and offering hands-on internship programs to bridge the gap between education and industry." />
-    <meta name="keywords" content="About StaxTech, tech startup India, digital solutions, student internships, web development" />
+    <title>About - StaxTech</title>
+    <meta name="description" content="About StaxTech: an MSME-registered, founder-led company from Yamuna Nagar, Haryana — internship training, business operations and in-house products like GymStax." />
     <meta name="author" content="StaxTech" />
-
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <meta name="theme-color" content="#050f22" />
-
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.staxtech.in/about.html" />
+    <meta property="og:site_name" content="StaxTech" />
+    <meta property="og:title" content="About - StaxTech" />
+    <meta property="og:description" content="About StaxTech: an MSME-registered, founder-led company from Yamuna Nagar, Haryana — internship training, business operations and in-house products like GymStax." />
+    <meta property="og:image" content="https://www.staxtech.in/assets/logo.png" />
+    <meta property="og:url" content="https://www.staxtech.in/about.html" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
-
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
     <style>
         :root {
-            --primary-color: #1b4fd0;
-            --secondary-color: #0a1930;
-            --accent-color: #c99a3c;
-            --bg-dark: #050f22;
-            --bg-medium: #0a1930;
-            --bg-light: #1f1f3a;
-            --text-primary: #f2eee5;
-            --text-secondary: #7a879c;
+            --primary-color: #4f46e5;
+            --secondary-color: #7c3aed;
+            --accent-color: #db2777;
+            --bg-dark: #0f172a;
+            /* Slate dark blue */
+            --bg-medium: #1e293b;
+            /* Lighter slate */
+            --bg-light: #334155;
+            /* Even lighter slate */
+            --text-primary: #f8fafc;
+            /* Off-white */
+            --text-secondary: #cbd5e1;
+            /* Lighter gray */
             --border-color: rgba(255, 255, 255, 0.1);
-            --shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.3);
             --radius-lg: 1rem;
             --transition-speed: 0.4s;
         }
 
-        * { margin: 0; padding: 0; box-sizing: border-box; }
+        /* Base and Reset */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
-        html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
 
         body {
             font-family: 'Inter', sans-serif;
             background-color: var(--bg-dark);
             color: var(--text-primary);
             line-height: 1.7;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+            overflow-x: hidden;
         }
 
-        .container { max-width: 1100px; margin: 0 auto; padding: 0 1.5rem; }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
 
-        /* --- Page Pre-loader --- */
+        /* Preloader */
         .preloader {
-            position: fixed; top: 0; left: 0;
-            width: 100%; height: 100%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
             background: var(--bg-dark);
-            display: flex; justify-content: center; align-items: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             z-index: 9999;
-            transition: opacity 0.5s ease, visibility 0.5s ease;
+            transition: opacity 0.6s ease, visibility 0.6s ease;
         }
-        .preloader.hidden { opacity: 0; visibility: hidden; }
+
+        .preloader.hidden {
+            opacity: 0;
+            visibility: hidden;
+        }
+
         .spinner {
-            width: 50px; height: 50px;
+            width: 50px;
+            height: 50px;
             border: 5px solid var(--bg-medium);
             border-top-color: var(--primary-color);
             border-radius: 50%;
-            animation: spin 1s linear infinite;
-        }
-        @keyframes spin { to { transform: rotate(360deg); } }
-
-        /* --- Animations & Typography --- */
-        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
-        .fade-in.visible { opacity: 1; transform: translateY(0); }
-        h1, h2, h3 { font-weight: 700; line-height: 1.3; color: var(--text-primary); }
-        h1 { font-size: clamp(2.5rem, 5vw, 3.8rem); }
-        h2 { font-size: clamp(2rem, 4vw, 2.75rem); text-align: center; margin-bottom: 3rem; }
-        p { color: var(--text-secondary); }
-        .section { padding: 6rem 0; overflow: hidden; position: relative; }
-        .section-subtitle {
-            text-align: center; color: var(--primary-color);
-            font-weight: 600; text-transform: uppercase;
-            letter-spacing: 1px; margin-bottom: 0.5rem;
+            animation: spin 1.2s cubic-bezier(0.5, 0, 0.5, 1) infinite;
         }
 
-        /* --- Header --- */
-        .header {
-            background-color: rgba(10, 10, 26, 0.8); backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            padding: 1rem 0; position: sticky; top: 0; z-index: 1000;
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
         }
-        .logo img { height: 40px; }
-        .nav-links { display: flex; list-style: none; }
-        .nav-links a { color: var(--text-primary); text-decoration: none; margin: 0 1rem; font-weight: 600; position: relative; transition: color 0.3s ease; }
-        .nav-links a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 50%; transform: translateX(-50%); background-color: var(--primary-color); transition: width 0.3s ease; }
-        .nav-links a:hover, .nav-links a.active { color: var(--primary-color); }
-        .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
-        .menu-toggle{display:none;width:48px;height:48px;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:transparent;border:1px solid rgba(100,116,139,.4);border-radius:12px;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}.menu-toggle .bar{display:block;width:24px;height:2.5px;border-radius:2px;background:#0f2a52;transition:transform .3s ease,opacity .3s ease}.menu-toggle.open .bar:nth-child(1){transform:translateY(8.5px) rotate(45deg)}.menu-toggle.open .bar:nth-child(2){opacity:0}.menu-toggle.open .bar:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
-        .header .container { display: flex; justify-content: space-between; align-items: center; }
 
-        /* --- Hero Section with Particle Nebula --- */
-        .hero {
-            padding: 8rem 0; text-align: center;
-            position: relative; overflow: hidden;
+        /* Animations & Typography */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
         }
-        #particle-canvas {
-            position: absolute; top: 0; left: 0;
-            width: 100%; height: 100%; z-index: 1;
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
         }
-        .hero .container { position: relative; z-index: 2; }
-        .hero h1 {
+
+        h1,
+        h2,
+        h3 {
+            font-weight: 700;
+            line-height: 1.3;
             color: var(--text-primary);
-            position: relative;
-            display: inline-block;
         }
-        /* Glitch Effect */
-        .hero h1:hover::before, .hero h1:hover::after {
-            content: attr(data-text);
-            position: absolute; top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: var(--bg-dark);
+
+        h1 {
+            font-size: clamp(2.8rem, 5vw, 4.2rem);
+            text-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+        }
+
+        h2 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            text-align: center;
+            margin-bottom: 3.5rem;
+        }
+
+        h3 {
+            font-size: 1.75rem;
+        }
+
+        p {
+            color: var(--text-secondary);
+            max-width: 65ch;
+        }
+
+        .section {
+            padding: 7rem 0;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .section-subtitle {
+            text-align: center;
+            color: var(--primary-color);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 0.75rem;
+        }
+
+        /* Header */
+        .header {
+            background-color: transparent;
+            padding: 1.25rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: background-color 0.4s ease, border-bottom 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .header {
+            background: rgba(10, 18, 38, 0.72);
+            backdrop-filter: blur(16px) saturate(160%);
+            -webkit-backdrop-filter: blur(16px) saturate(160%);
+            border-bottom: 1px solid rgba(125, 211, 252, 0.18);
+        }
+
+        .header.scrolled {
+            background-color: rgba(8, 15, 34, 0.92);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border-bottom: 1px solid rgba(125, 211, 252, 0.28);
+            box-shadow: 0 10px 34px rgba(2, 6, 23, 0.45);
+        }
+
+        .header .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
+        .logo img {
+            height: 45px;
+            width: auto;
+            display: block;
+        }
+
+        .nav-links {
+            display: flex;
+            align-items: center;
+            gap: 0.35rem;
+            list-style: none;
+            margin: 0;
+            padding: 0.35rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 999px;
+        }
+
+        .nav-links a {
+            color: #dbeafe;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.95rem;
+            position: relative;
+            transition: color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+            padding: 0.55rem 1rem;
+            border-radius: 999px;
+            white-space: nowrap;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
+            transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
+        }
+
+        .nav-links a:hover {
+            color: #ffffff;
+            background: rgba(56, 189, 248, 0.16);
+            transform: translateY(-1px);
+        }
+
+        .nav-links a.active {
+            color: #ffffff;
+            background: linear-gradient(135deg, #2563eb, #38bdf8);
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
+        }
+
+        .nav-links a:hover::after,
+        .nav-links a.active::after {
+            width: 100%;
+        }
+
+        .menu-toggle {
+            display: none;
+            width: 48px; height: 48px;
+            flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(125,211,252,0.35);
+            border-radius: 12px;
+            cursor: pointer; padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .menu-toggle .bar {
+            display: block; width: 24px; height: 2.5px; border-radius: 2px;
+            background: #ffffff;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .menu-toggle.open .bar:nth-child(1) { transform: translateY(8.5px) rotate(45deg); }
+        .menu-toggle.open .bar:nth-child(2) { opacity: 0; }
+        .menu-toggle.open .bar:nth-child(3) { transform: translateY(-8.5px) rotate(-45deg); }
+
+        /* Hero Section */
+        .hero {
+            padding: 5rem 0;
+            text-align: center;
+            position: relative;
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: radial-gradient(ellipse at bottom, var(--bg-medium) 0%, var(--bg-dark) 70%);
             overflow: hidden;
         }
-        .hero h1:hover::before {
-            left: 2px;
-            text-shadow: -2px 0 var(--accent-color);
-            animation: glitch-anim-1 2s infinite linear alternate-reverse;
-        }
-        .hero h1:hover::after {
-            left: -2px;
-            text-shadow: -2px 0 var(--secondary-color), 2px 2px var(--accent-color);
-            animation: glitch-anim-2 2s infinite linear alternate-reverse;
-        }
-        @keyframes glitch-anim-1 { 0% { clip: rect(25px, 9999px, 89px, 0); } 100% { clip: rect(84px, 9999px, 31px, 0); } }
-        @keyframes glitch-anim-2 { 0% { clip: rect(45px, 9999px, 100px, 0); } 100% { clip: rect(6px, 9999px, 76px, 0); } }
 
-        .hero p { font-size: 1.25rem; max-width: 700px; margin: 1.5rem auto 2.5rem; color: var(--text-secondary); }
-        .btn {
-            display: inline-block; padding: 1rem 2.5rem; border-radius: 50px;
-            text-decoration: none; font-weight: 600;
-            background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
-            color: var(--text-primary);
-            transition: all var(--transition-speed) ease;
-            box-shadow: 0 5px 20px rgba(79, 70, 229, 0.4);
-            border: none;
-        }
-        .btn:hover { transform: translateY(-5px) scale(1.05); box-shadow: 0 10px 25px rgba(79, 70, 229, 0.6); }
-
-        /* --- About Story Section --- */
-        .about-story { background-color: var(--bg-medium); }
-        .about-story .container { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
-        .about-story-image img { width: 100%; border-radius: var(--radius-lg); box-shadow: var(--shadow-lg); border: 2px solid var(--border-color);}
-
-        /* --- Dual Mission Section with Aurora Hover --- */
-        .mission-section { background: var(--bg-dark); }
-        .mission-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
-        .mission-card {
-            background: var(--bg-medium);
-            padding: 2.5rem; border-radius: var(--radius-lg);
-            border: 1px solid var(--border-color);
-            transition: all var(--transition-speed) ease;
-            position: relative; overflow: hidden;
-        }
-        .mission-card::before { /* Corner Brackets */
-            content: ' corners ';
+        #hero-canvas {
             position: absolute;
-            top: 10px; right: 10px;
-            font-family: monospace;
-            color: var(--border-color);
-            opacity: 0;
-            transition: opacity 0.3s ease;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
         }
-        .mission-card:hover::before { opacity: 1; }
-        .mission-card .aurora-glow { /* Aurora effect */
-            position: absolute; top: 0; left: 0;
-            width: 200%; height: 200%;
-            background: radial-gradient(circle, var(--secondary-color), transparent 50%);
-            opacity: 0;
-            transition: opacity 0.5s ease;
-            animation: aurora-spin 10s linear infinite;
+
+        .hero .container {
+            position: relative;
+            z-index: 2;
         }
-        .mission-card:hover .aurora-glow { opacity: 0.1; }
-        @keyframes aurora-spin { to { transform: rotate(360deg); } }
-        .mission-card .card-content { position: relative; z-index: 2; }
-        .mission-card .icon { font-size: 2.5rem; color: var(--primary-color); margin-bottom: 1.5rem; }
-        .mission-card h3 { margin-bottom: 1rem; }
 
-        /* --- Core Values Section --- */
-        .values-section { background-color: var(--bg-medium); }
-        .values-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center; }
-        .value-item .icon { font-size: 2rem; color: var(--primary-color); margin-bottom: 1rem; }
-        .value-item h4 { font-size: 1.25rem; color: var(--text-primary); }
+        .hero h1 {
+            margin-bottom: 1rem;
+        }
 
-        /* --- Stats Section --- */
-        .stats-section { background: var(--bg-dark); }
-        .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; text-align: center; }
-        .stat-item h3 { font-size: 3.5rem; color: var(--text-primary); background: -webkit-linear-gradient(45deg, var(--primary-color), var(--accent-color)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        
-        /* --- CTA & Footer --- */
-        .cta-section { background-color: var(--bg-medium); text-align: center; }
-        .footer { background-color: var(--bg-dark); border-top: 1px solid var(--border-color); color: var(--text-secondary); padding: 5rem 0 2rem; }
-        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
-        .footer-column h4 { color: var(--text-primary); margin-bottom: 1.5rem; }
-        .footer-links { list-style: none; padding: 0; }
-        .footer-links li { margin-bottom: 0.75rem; }
-        .footer-links a { color: var(--text-secondary); text-decoration: none; transition: color var(--transition-speed); }
-        .footer-links a:hover { color: var(--primary-color); }
-        .social-icons a { color: var(--text-secondary); font-size: 1.5rem; transition: color var(--transition-speed); }
-        .social-icons a:hover { color: var(--primary-color); }
-        .footer-bottom { text-align: center; padding-top: 2rem; border-top: 1px solid var(--border-color); }
-        
-        /* --- Responsive Design --- */
+        .hero p {
+            margin: 0 auto 2.5rem;
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        .hero .btn-group {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            color: var(--text-primary);
+            border: none;
+            position: relative;
+            z-index: 1;
+            transition: all 0.4s ease;
+            overflow: hidden;
+        }
+
+        .btn i {
+            transition: transform 0.3s ease;
+        }
+
+        .btn:hover i {
+            transform: translateX(4px);
+        }
+
+        .btn-primary {
+            background: linear-gradient(270deg, var(--primary-color), var(--secondary-color));
+            background-size: 200% 200%;
+            animation: gradientShift 8s ease infinite;
+            box-shadow: 0 5px 20px rgba(79, 70, 229, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 10px 25px rgba(79, 70, 229, 0.5);
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+
+            50% {
+                background-position: 100% 50%;
+            }
+
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--primary-color);
+        }
+
+        .btn-secondary:hover {
+            background: var(--primary-color);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.4);
+        }
+
+        /* About Section */
+        .about-section {
+            background-color: var(--bg-dark);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 5rem;
+        }
+
+        .about-image img {
+            border-radius: var(--radius-lg);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+            width: 100%;
+        }
+
+        .about-content h3 {
+            margin-bottom: 1rem;
+        }
+
+        .about-content p {
+            margin-bottom: 1.5rem;
+        }
+
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .feature-list li {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            transition: transform 0.3s ease;
+        }
+
+        .feature-list li:hover {
+            transform: translateX(5px);
+        }
+
+        .feature-list i {
+            color: var(--accent-color);
+            margin-right: 0.75rem;
+            font-size: 1.2rem;
+            width: 24px;
+            text-align: center;
+        }
+
+        /* Services Section */
+        .services {
+            background-color: var(--bg-medium);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .service-card {
+            background: var(--bg-light);
+            padding: 2.5rem;
+            border-radius: var(--radius-lg);
+            border: 1px solid var(--border-color);
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+            text-align: center;
+        }
+
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border-radius: var(--radius-lg);
+            border: 2px solid transparent;
+            background: conic-gradient(from var(--angle), var(--secondary-color), var(--primary-color), var(--accent-color), var(--secondary-color)) border-box;
+            -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
+            -webkit-mask-composite: destination-out;
+            mask-composite: exclude;
+            mask-composite: exclude;
+            opacity: 0;
+            transition: opacity 0.4s ease;
+            animation: rotate 4s linear infinite paused;
+            --angle: 0deg;
+        }
+
+        @property --angle {
+            syntax: '<angle>';
+            initial-value: 0deg;
+            inherits: false;
+        }
+
+        @keyframes rotate {
+            to {
+                --angle: 360deg;
+            }
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        .service-card:hover::before {
+            opacity: 1;
+            animation-play-state: running;
+        }
+
+        .service-card .icon {
+            font-size: 3rem;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .service-card h3 {
+            margin-bottom: 1rem;
+        }
+
+        .service-card p {
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Testimonials Section */
+        .testimonials {
+            background-color: var(--bg-dark);
+        }
+
+        .testimonial-carousel {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            cursor: grab;
+        }
+
+        .testimonial-carousel:active {
+            cursor: grabbing;
+        }
+
+        .testimonial-wrapper {
+            display: flex;
+            transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1);
+        }
+
+        .testimonial-card {
+            min-width: 100%;
+            flex-shrink: 0;
+            background-image: radial-gradient(circle at top left, var(--bg-light), var(--bg-medium));
+            border: 1px solid var(--border-color);
+            border-radius: var(--radius-lg);
+            padding: 3rem;
+            text-align: center;
+            opacity: 0.5;
+            transform: scale(0.9);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '\f10d';
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            top: 1.5rem;
+            left: 2rem;
+            font-size: 3rem;
+            color: rgba(255, 255, 255, 0.05);
+            z-index: 1;
+        }
+
+        .testimonial-card>* {
+            position: relative;
+            z-index: 2;
+        }
+
+        .testimonial-card.active {
+            opacity: 1;
+            transform: scale(1);
+        }
+
+        .testimonial-card p {
+            font-size: 1.15rem;
+            font-style: italic;
+            margin: 0 auto;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-top: 1.5rem;
+            margin-bottom: 0.25rem;
+            font-size: 1.1rem;
+        }
+
+        .testimonial-role {
+            font-size: 0.9rem;
+            color: var(--primary-color);
+        }
+
+        .rating {
+            color: #facc15;
+            margin-top: 1rem;
+        }
+
+        .carousel-nav {
+            display: flex;
+            justify-content: space-between;
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 110%;
+            left: -5%;
+        }
+
+        .carousel-nav button {
+            background: var(--bg-light);
+            color: var(--text-primary);
+            border: 1px solid var(--border-color);
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .carousel-nav button:hover {
+            background: var(--primary-color);
+            border-color: var(--primary-color);
+            transform: scale(1.1);
+        }
+
+        .carousel-dots {
+            display: flex;
+            justify-content: center;
+            margin-top: 2.5rem;
+            gap: 0.75rem;
+        }
+
+        .carousel-dot {
+            width: 10px;
+            height: 10px;
+            background-color: var(--border-color);
+            border-radius: 50%;
+            cursor: pointer;
+            transition: all 0.4s;
+        }
+
+        .carousel-dot.active {
+            background-color: var(--primary-color);
+            transform: scale(1.3);
+        }
+
+        /* Footer */
+        .footer {
+            background-color: var(--bg-medium);
+            border-top: 1px solid var(--border-color);
+            color: var(--text-secondary);
+            padding: 5rem 0 2rem;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 3rem;
+            margin-bottom: 3rem;
+        }
+
+        .footer-column p {
+            max-width: none;
+        }
+
+        .footer-column h4 {
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+        }
+
+        .footer-links {
+            list-style: none;
+            padding: 0;
+        }
+
+        .footer-links li {
+            margin-bottom: 0.75rem;
+        }
+
+        .footer-links a,
+        .footer-links p {
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.4s, padding-left 0.4s;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-color);
+            padding-left: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .social-icons a {
+            color: var(--text-secondary);
+            font-size: 1.5rem;
+            transition: color 0.4s, transform 0.4s;
+        }
+
+        .social-icons a:hover {
+            color: var(--primary-color);
+            transform: translateY(-3px);
+        }
+
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            bottom: 40px;
+            right: 40px;
+            background-color: #25D366;
+            color: #FFF;
+            border-radius: 50px;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 2px 2px 6px rgba(0, 0, 0, 0.4);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            animation: pulse 2s infinite;
+            transition: transform 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            animation-play-state: paused;
+        }
+
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 15px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        /* Responsive Design */
         @media (max-width: 992px) {
-            .about-story .container { grid-template-columns: 1fr; }
-            .about-story-image { order: -1; margin-bottom: 2rem; }
-            .footer-grid { grid-template-columns: 1fr 1fr; }
+            .about-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .about-image {
+                order: -1;
+                margin-bottom: 2rem;
+            }
+
+            .about-content h3 {
+                text-align: center;
+            }
+
+            .feature-list {
+                display: inline-block;
+                text-align: left;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
         }
+
         @media (max-width: 768px) {
-            h1 { font-size: 2.2rem; } h2 { font-size: 1.8rem; }
-            .nav-links { display: none; position: absolute; top: 70px; left: 0; width: 100%; background: var(--bg-dark); flex-direction: column; padding: 2rem 0; box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
-            .nav-links.active { display: flex; }
-            .menu-toggle { display: flex; }
-            .footer-grid { grid-template-columns: 1fr; text-align: center; }
-            .footer-column .social-icons { justify-content: center; }
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            h2 {
+                font-size: 2.2rem;
+            }
+
+            .hero {
+                min-height: 80vh;
+                padding: 5rem 0;
+            }
+
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background: rgba(8, 15, 34, 0.97);
+                backdrop-filter: blur(18px);
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0.25rem;
+                padding: 1rem;
+                border-radius: 0 0 1rem 1rem;
+                border-bottom: 1px solid var(--border-color);
+                box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+            }
+
+            .nav-links.active {
+                display: flex;
+            }
+
+            .nav-links li {
+                margin: 0;
+                text-align: center;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 0.8rem 1rem;
+            }
+
+            .menu-toggle {
+                display: flex;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .social-icons {
+                justify-content: center;
+            }
+
+            .carousel-nav {
+                display: none;
+            }
+
+            .testimonial-card {
+                padding: 2.5rem 1.5rem;
+            }
+
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 24px;
+            }
         }
-    </style>
-<link rel="stylesheet" href="assets/theme-ops.css?v=5" />
-<link rel="stylesheet" href="assets/winter2027.css?v=3" />
+    
+        .page-hero { min-height: 52vh; padding: 8rem 0 4rem; }
+        .page-hero h1 { font-size: clamp(2.2rem, 5vw, 3.4rem); }
+        .card-link { display:inline-flex; align-items:center; gap:.45rem; margin-top:1rem; font-weight:600; }
+        .check-list { list-style:none; padding:0; margin:1rem 0 0; text-align:left; }
+        .check-list li { padding:.32rem 0; color:var(--text-secondary,#cbd5e1); }
+        .check-list i { color:var(--accent,#38bdf8); margin-right:.5rem; }
+        .cta-band { text-align:center; }
+        .story p { max-width:820px; margin:0 auto 1.1rem; line-height:1.75; }
+</style>
 </head>
 <body>
-    <div class="preloader" id="preloader"><div class="spinner"></div></div>
-
     <header class="header" id="header">
         <div class="container">
-            <a href="index.html" class="logo"><img src="assets/logo.svg" alt="StaxTech Logo"></a>
-            <nav>
+            <a href="index.html" class="logo" aria-label="StaxTech Home">
+                <img src="assets/logo-white.svg" alt="StaxTech" width="156" height="45">
+            </a>
+            <nav aria-label="Main Navigation">
                 <ul class="nav-links" id="nav-links">
                     <li><a href="index.html">Home</a></li>
                     <li><a href="services.html">Services</a></li>
@@ -242,187 +877,130 @@
                     <li><a href="about.html" class="active">About</a></li>
                     <li><a href="index.html#contact">Contact</a></li>
                 </ul>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
             </nav>
-            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
         </div>
     </header>
 
     <main>
-        <section class="hero">
-            <canvas id="particle-canvas"></canvas>
+        <section class="hero page-hero">
             <div class="container fade-in">
-                <h1 data-text="Bridging Theory and Practice.">Bridging Theory and Practice.</h1>
-                <p>StaxTech is your partner on the journey to success. We build practical digital products and run hands-on internships for students.</p>
-                <a href="#about-story" class="btn">Discover Our Story</a>
+                <p class="section-subtitle">About Us</p>
+                <h1>One Founder. Real Work.</h1>
+                <p>StaxTech is an MSME-registered, founder-led company from Yamuna Nagar, Haryana, India.</p>
             </div>
         </section>
 
-        <section id="about-story" class="section about-story">
+        <section class="section fade-in story">
             <div class="container">
-                <div class="about-story-content fade-in">
-                    <h3 class="section-subtitle" style="text-align:left;">Who We Are</h3>
-                    <h2 style="text-align:left; margin-bottom: 1.5rem;">An Indian Tech Startup with a Passion for Growth</h2>
-                    <p>StaxTech is passionate about creating smart digital solutions. From software development to mobile and web applications, cloud services, and more, we help businesses and individuals grow with innovative technology.</p>
-                    <p>But we’re more than just tech — <strong>we’re a learning hub for aspiring professionals!</strong></p>
-                </div>
-                <div class="about-story-image fade-in" style="transition-delay: 0.2s;">
-                    <img src="assets/about.png" alt="StaxTech workspace">
-                </div>
+                <p class="section-subtitle">Our Story</p>
+                <h2>Why StaxTech Exists</h2>
+                <p>StaxTech was started by <strong>Pawan Kushwaha</strong> with a simple aim: build work that can one day provide jobs to non-tech employees — catalog work, data work and back-office operations that honest, hardworking people can learn and do well.</p>
+                <p>Today StaxTech runs on three legs. <strong>Internship and training</strong> helps students gain practical, project-based skills. <strong>Business operations</strong> supports companies with catalog, data and back-office work, starting with a small paid pilot. And <strong>our own products</strong> — like the GymStax gym management platform and the Photo PDF Dost Android app — are built and maintained in-house.</p>
+                <p>We are young and we say so plainly. There is no big team to claim and no client list to show off yet — every pilot is handled personally by the founder, and the team will grow only when funded client work makes it possible.</p>
             </div>
         </section>
 
-        <section class="section mission-section">
+        <section class="section services fade-in">
             <div class="container">
-                <h3 class="section-subtitle">Our Dual Mission</h3>
-                <h2>Empowering Businesses & Students</h2>
-                <div class="mission-grid">
-                    <div class="mission-card fade-in">
-                        <div class="aurora-glow"></div>
-                        <div class="card-content">
-                            <i class="fas fa-briefcase icon"></i>
-                            <h3>For Businesses</h3>
-                            <p>We deliver innovative and scalable digital solutions that help businesses of all sizes thrive in a competitive landscape.</p>
-                        </div>
-                    </div>
-                    <div class="mission-card fade-in" style="transition-delay: 0.2s;">
-                        <div class="aurora-glow"></div>
-                        <div class="card-content">
-                            <i class="fas fa-user-graduate icon"></i>
-                            <h3>For Students</h3>
-                            <p>Our hands-on internship programs give students real-world experience to build projects and launch their careers.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-        
-        <section class="section values-section">
-            <div class="container">
-                <h3 class="section-subtitle">Our Philosophy</h3>
-                <h2>How We Work</h2>
-                <div class="values-grid">
-                    <div class="value-item fade-in"><i class="fas fa-tools icon"></i><h4>Learning by Doing</h4></div>
-                    <div class="value-item fade-in" style="transition-delay: 0.2s;"><i class="fas fa-users icon"></i><h4>Growing Together</h4></div>
-                    <div class="value-item fade-in" style="transition-delay: 0.4s;"><i class="fas fa-lightbulb icon"></i><h4>Embracing Innovation</h4></div>
+                <p class="section-subtitle">How We Work</p>
+                <h2>Our Principles</h2>
+                <div class="services-grid">
+                <article class="service-card">
+                    <i class="fas fa-handshake icon"></i>
+                    <h3>Honest First</h3>
+                    <p>No fake testimonials, no invented numbers, no guaranteed results. What you see is what we are.</p>
+                    <ul class="check-list"><li><i class='fas fa-check-circle'></i>Founder-led, personally handled pilots</li><li><i class='fas fa-check-circle'></i>Clear scope before work starts</li><li><i class='fas fa-check-circle'></i>No job or stipend promises to interns</li></ul>
+                    
+                </article>
+                <article class="service-card">
+                    <i class="fas fa-seedling icon"></i>
+                    <h3>Start Small, Grow Real</h3>
+                    <p>Small paid pilots before recurring work — for clients and for us.</p>
+                    <ul class="check-list"><li><i class='fas fa-check-circle'></i>One scoped task first</li><li><i class='fas fa-check-circle'></i>Quality judged on real output</li><li><i class='fas fa-check-circle'></i>Recurring work only after trust</li></ul>
+                    
+                </article>
+                <article class="service-card">
+                    <i class="fas fa-people-group icon"></i>
+                    <h3>Jobs for Non-Tech Talent</h3>
+                    <p>Our long-term goal is work that employs people beyond the tech bubble.</p>
+                    <ul class="check-list"><li><i class='fas fa-check-circle'></i>Catalog and data operations</li><li><i class='fas fa-check-circle'></i>Training before responsibility</li><li><i class='fas fa-check-circle'></i>Hiring only on funded work</li></ul>
+                    
+                </article>
                 </div>
             </div>
         </section>
 
-
-        <section class="section cta-section">
-            <div class="container fade-in">
-                <h2>Join Us Today!</h2>
-                <p>Start building your future with StaxTech!</p>
-                <a href="apply.html" class="btn">Explore Internships</a>
+        <section class="section fade-in">
+            <div class="container cta-band">
+                <p class="section-subtitle">Contact</p>
+                <h2>Talk to the Founder</h2>
+                <p>Yamuna Nagar, Haryana, India · MSME Registered</p>
+                <div class="btn-group">
+                    <a href="mailto:info@staxtech.in" class="btn btn-primary">info@staxtech.in</a>
+                    <a href="tel:+918816925215" class="btn btn-secondary">+91 8816925215</a>
+                </div>
             </div>
         </section>
     </main>
-
-    <footer class="footer">
-        <div class="container">
-             <div class="footer-grid">
-                 <div class="footer-column"><h4>StaxTech</h4><p>Building futures with innovative technology.</p><div class="social-icons" style="display:flex; gap: 1rem;"><a href="https://www.linkedin.com/company/stax-tech/" target="_blank" rel="noopener" aria-label="StaxTech on LinkedIn"><i class="fab fa-linkedin"></i></a></div></div>
-                 <div class="footer-column"><h4>Explore</h4><ul class="footer-links"><li><a href="services.html">Services</a></li><li><a href="apply.html">Internships</a></li><li><a href="index.html#contact">Contact</a></li></ul></div>
-                 <div class="footer-column"><h4>Legal</h4><ul class="footer-links"><li><a href="terms.html">Terms of Service</a></li><li><a href="terms.html">Privacy Policy</a></li></ul></div>
+<footer class="footer fade-in" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-column">
+                <h4>StaxTech</h4>
+                <p>Innovative technology solutions, custom software engineering, and hands-on internship programs empowering businesses and students worldwide.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/company/stax-tech/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://github.com/Pawan16925" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/+918816925215" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
             </div>
-            <div class="footer-bottom"><p>&copy; <span id="currentYear"></span> StaxTech. All Rights Reserved.</p></div>
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="tools/index.html">Tools Hub</a></li>
+                    <li><a href="verifycert-new.html">Verification Portal</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Internships</h4>
+                <ul class="footer-links">
+                    <li><a href="instructions.html">Internship Instructions</a></li>
+                    <li><a href="apply.html">Apply Now</a></li>
+                    <li><a href="offer.html">Offer Letter Finder</a></li>
+                    <li><a href="project-submission.html">Project Submission</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul class="footer-links">
+                    <li><a href="mailto:info@staxtech.in"><i class="fas fa-envelope mr-2"></i> info@staxtech.in</a></li>
+                    <li><a href="tel:+918816925215"><i class="fas fa-phone mr-2"></i> +91 8816925215</a></li>
+                    <li>
+                        <p><i class="fas fa-location-dot mr-2"></i> Haryana, India (MSME Registered)</p>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; <span id="copyrightYear">2026</span> StaxTech. All Rights Reserved. | MSME Registered
         </div>
     </footer>
-
+    <a href="https://wa.me/918816925215" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><i class="fab fa-whatsapp"></i></a>
     <script>
-    document.addEventListener('DOMContentLoaded', function () {
-        // --- Preloader ---
-        const preloader = document.getElementById('preloader');
-        window.addEventListener('load', () => {
-            preloader.classList.add('hidden');
-        });
-
-        // --- Interactive Particle Nebula ---
-        const canvas = document.getElementById('particle-canvas');
-        if(canvas) {
-            const ctx = canvas.getContext('2d');
-            canvas.width = window.innerWidth;
-            canvas.height = canvas.parentElement.offsetHeight;
-
-            let particles = [];
-            let mouse = { x: null, y: null, radius: (canvas.height / 80) * (canvas.width / 80) };
-
-            window.addEventListener('mousemove', (event) => {
-                mouse.x = event.x;
-                mouse.y = event.y;
-            });
-
-            class Particle {
-                constructor(x, y, directionX, directionY, size, color) {
-                    this.x = x; this.y = y; this.directionX = directionX; this.directionY = directionY; this.size = size; this.color = color;
-                }
-                draw() {
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2, false);
-                    ctx.fillStyle = 'rgba(79, 70, 229, 0.5)';
-                    ctx.fill();
-                }
-                update() {
-                    if (this.x > canvas.width || this.x < 0) this.directionX = -this.directionX;
-                    if (this.y > canvas.height || this.y < 0) this.directionY = -this.directionY;
-                    this.x += this.directionX;
-                    this.y += this.directionY;
-                    this.draw();
-                }
-            }
-
-            function initParticles() {
-                particles = [];
-                let numberOfParticles = (canvas.height * canvas.width) / 9000;
-                for (let i = 0; i < numberOfParticles; i++) {
-                    let size = (Math.random() * 2) + 1;
-                    let x = (Math.random() * ((innerWidth - size * 2) - (size * 2)) + size * 2);
-                    let y = (Math.random() * ((innerHeight - size * 2) - (size * 2)) + size * 2);
-                    let directionX = (Math.random() * .4) - .2;
-                    let directionY = (Math.random() * .4) - .2;
-                    particles.push(new Particle(x, y, directionX, directionY, size));
-                }
-            }
-
-            function animateParticles() {
-                requestAnimationFrame(animateParticles);
-                ctx.clearRect(0, 0, innerWidth, innerHeight);
-                for (let i = 0; i < particles.length; i++) {
-                    particles[i].update();
-                }
-            }
-            
-            initParticles();
-            animateParticles();
-
-            window.addEventListener('resize', () => {
-                canvas.width = window.innerWidth;
-                canvas.height = canvas.parentElement.offsetHeight;
-                initParticles();
-            });
-        }
-        
-        // --- Shared Intersection Observer for Animations ---
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                    observer.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.1 });
-        
-        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
-        
-        // --- Consistent Header, Menu, Footer Logic ---
-        const header = document.getElementById('header');
-        const menuToggle = document.getElementById('menu-toggle');
-        const navLinks = document.getElementById('nav-links');
-        document.getElementById('currentYear').textContent = new Date().getFullYear();
-        menuToggle.addEventListener('click', () => { const open = navLinks.classList.toggle('active'); menuToggle.classList.toggle('open', open); menuToggle.setAttribute('aria-expanded', open); });
-        window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 50));
-    });
+    (function(){
+      var t=document.getElementById('menu-toggle'),n=document.getElementById('nav-links');
+      if(t&&n){t.addEventListener('click',function(){var o=n.classList.toggle('active');t.classList.toggle('open',o);t.setAttribute('aria-expanded',o);});}
+      var y=document.getElementById('copyrightYear'); if(y) y.textContent=new Date().getFullYear();
+      var els=document.querySelectorAll('.fade-in');
+      if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');io.unobserve(e.target);}});},{threshold:.12});els.forEach(function(el){io.observe(el);});}
+      else{els.forEach(function(el){el.classList.add('visible');});}
+    })();
     </script>
-<script src="assets/winter2027.js?v=2" defer></script>
 </body>
 </html>
