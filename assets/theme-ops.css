@@ -273,3 +273,14 @@ footer,.stx-footer{background:linear-gradient(180deg,#0b1e3f,var(--navy-deep))!i
   .product-card,.testimonial-card,.service-card,.tool-card{transition:none}
   .product-card:hover,.testimonial-card:hover,.service-card:hover,.tool-card:hover{transform:none}
 }
+
+/* Hamburger — saaf CSS 3 lines, tap par X (phone view) */
+.stx-burger,.menu-toggle .bar{box-sizing:border-box}
+.stx-burger{display:none;width:48px;height:48px;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:transparent;border:1px solid rgba(100,116,139,.4);border-radius:12px;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}
+@media(max-width:767px){.stx-burger{display:flex}}
+.stx-burger .bar,.menu-toggle .bar{display:block;width:24px;height:2.5px;border-radius:2px;background:#0f2a52;transition:transform .3s ease,opacity .3s ease}
+.stx-burger.open .bar:nth-child(1),.menu-toggle.open .bar:nth-child(1){transform:translateY(8.5px) rotate(45deg)}
+.stx-burger.open .bar:nth-child(2),.menu-toggle.open .bar:nth-child(2){opacity:0}
+.stx-burger.open .bar:nth-child(3),.menu-toggle.open .bar:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
+.menu-toggle{flex-direction:column;gap:6px;padding:0;-webkit-tap-highlight-color:transparent}
+@media(max-width:768px){.header .menu-toggle{display:inline-flex}}

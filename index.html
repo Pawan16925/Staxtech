@@ -319,10 +319,22 @@
 
         .menu-toggle {
             display: none;
-            font-size: 1.5rem;
-            cursor: pointer;
-            color: var(--text-primary);
+            width: 48px; height: 48px;
+            flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+            background: rgba(255,255,255,0.08);
+            border: 1px solid rgba(125,211,252,0.35);
+            border-radius: 12px;
+            cursor: pointer; padding: 0;
+            -webkit-tap-highlight-color: transparent;
         }
+        .menu-toggle .bar {
+            display: block; width: 24px; height: 2.5px; border-radius: 2px;
+            background: #ffffff;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        .menu-toggle.open .bar:nth-child(1) { transform: translateY(8.5px) rotate(45deg); }
+        .menu-toggle.open .bar:nth-child(2) { opacity: 0; }
+        .menu-toggle.open .bar:nth-child(3) { transform: translateY(-8.5px) rotate(-45deg); }
 
         /* Hero Section */
         .hero {
@@ -876,7 +888,7 @@
             }
 
             .menu-toggle {
-                display: block;
+                display: flex;
             }
 
             .footer-grid {
@@ -928,7 +940,7 @@
                     <li><a href="about.html">About</a></li>
                     <li><a href="#contact">Contact</a></li>
                 </ul>
-                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><i class="fas fa-bars"></i></button>
+                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
             </nav>
         </div>
     </header>
@@ -1110,13 +1122,15 @@
             const menuToggle = document.getElementById('menu-toggle');
             const navLinks = document.getElementById('nav-links');
             menuToggle.addEventListener('click', () => {
-                navLinks.classList.toggle('active');
+                const open = navLinks.classList.toggle('active');
+                menuToggle.classList.toggle('open', open);
+                menuToggle.setAttribute('aria-expanded', open);
             });
             document.querySelectorAll('#nav-links a').forEach(link => {
                 link.addEventListener('click', () => {
-                    if (navLinks.classList.contains('active')) {
-                        navLinks.classList.remove('active');
-                    }
+                    navLinks.classList.remove('active');
+                    menuToggle.classList.remove('open');
+                    menuToggle.setAttribute('aria-expanded', 'false');
                 });
             });
 

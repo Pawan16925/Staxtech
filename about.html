@@ -96,7 +96,7 @@
         .nav-links a::after { content: ''; position: absolute; width: 0; height: 2px; bottom: -5px; left: 50%; transform: translateX(-50%); background-color: var(--primary-color); transition: width 0.3s ease; }
         .nav-links a:hover, .nav-links a.active { color: var(--primary-color); }
         .nav-links a:hover::after, .nav-links a.active::after { width: 100%; }
-        .menu-toggle { display: none; font-size: 1.5rem; cursor: pointer; }
+        .menu-toggle{display:none;width:48px;height:48px;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:transparent;border:1px solid rgba(100,116,139,.4);border-radius:12px;cursor:pointer;padding:0;-webkit-tap-highlight-color:transparent}.menu-toggle .bar{display:block;width:24px;height:2.5px;border-radius:2px;background:#0f2a52;transition:transform .3s ease,opacity .3s ease}.menu-toggle.open .bar:nth-child(1){transform:translateY(8.5px) rotate(45deg)}.menu-toggle.open .bar:nth-child(2){opacity:0}.menu-toggle.open .bar:nth-child(3){transform:translateY(-8.5px) rotate(-45deg)}
         .header .container { display: flex; justify-content: space-between; align-items: center; }
 
         /* --- Hero Section with Particle Nebula --- */
@@ -220,12 +220,12 @@
             h1 { font-size: 2.2rem; } h2 { font-size: 1.8rem; }
             .nav-links { display: none; position: absolute; top: 70px; left: 0; width: 100%; background: var(--bg-dark); flex-direction: column; padding: 2rem 0; box-shadow: 0 8px 16px rgba(0,0,0,0.1); }
             .nav-links.active { display: flex; }
-            .menu-toggle { display: block; }
+            .menu-toggle { display: flex; }
             .footer-grid { grid-template-columns: 1fr; text-align: center; }
             .footer-column .social-icons { justify-content: center; }
         }
     </style>
-<link rel="stylesheet" href="assets/theme-ops.css?v=4" />
+<link rel="stylesheet" href="assets/theme-ops.css?v=5" />
 <link rel="stylesheet" href="assets/winter2027.css?v=3" />
 </head>
 <body>
@@ -243,7 +243,7 @@
                     <li><a href="index.html#contact">Contact</a></li>
                 </ul>
             </nav>
-            <div class="menu-toggle" id="menu-toggle"><i class="fas fa-bars"></i></div>
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false"><span class="bar"></span><span class="bar"></span><span class="bar"></span></button>
         </div>
     </header>
 
@@ -419,10 +419,10 @@
         const menuToggle = document.getElementById('menu-toggle');
         const navLinks = document.getElementById('nav-links');
         document.getElementById('currentYear').textContent = new Date().getFullYear();
-        menuToggle.addEventListener('click', () => navLinks.classList.toggle('active'));
+        menuToggle.addEventListener('click', () => { const open = navLinks.classList.toggle('active'); menuToggle.classList.toggle('open', open); menuToggle.setAttribute('aria-expanded', open); });
         window.addEventListener('scroll', () => header.classList.toggle('scrolled', window.scrollY > 50));
     });
     </script>
-<script src="assets/winter2027.js?v=1" defer></script>
+<script src="assets/winter2027.js?v=2" defer></script>
 </body>
 </html>

@@ -15,6 +15,21 @@ document.querySelectorAll("header nav a, .nav-links a").forEach(function(a){
   try{var p=new URL(a.href).pathname.replace(/\/index\.html$/,"/").replace(/\/$/,"")||"/";
   if(p===here&&!a.hash){a.classList.add("active");a.setAttribute("aria-current","page");}}catch(e){}
 });
+
+/* Hamburger fix: icon-font ki jagah CSS 3 lines, tap par X */
+document.querySelectorAll(".menu-toggle,#mobile-menu-btn,.stx-menu-btn").forEach(function(btn){
+  if(!btn.querySelector(".bar")){
+    btn.innerHTML='<span class="bar"></span><span class="bar"></span><span class="bar"></span>';
+  }
+  btn.addEventListener("click",function(){
+    setTimeout(function(){
+      var nav=document.getElementById("nav-links")||document.getElementById("mobile-menu");
+      var open=nav?(nav.classList.contains("active")||!nav.classList.contains("hidden")):btn.classList.contains("open");
+      btn.classList.toggle("open",open);
+      btn.setAttribute("aria-expanded",String(open));
+    },0);
+  });
+});
 /* Scroll reveal */
 if(!reduced&&"IntersectionObserver" in window){
   var els=document.querySelectorAll(".product-card,.testimonial-card,.service-card,.tool-card,.section h2,.section-lead");
