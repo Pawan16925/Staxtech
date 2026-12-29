@@ -234,12 +234,19 @@
             transition: background-color 0.4s ease, border-bottom 0.4s ease, box-shadow 0.4s ease;
         }
 
+        .header {
+            background: rgba(10, 18, 38, 0.72);
+            backdrop-filter: blur(16px) saturate(160%);
+            -webkit-backdrop-filter: blur(16px) saturate(160%);
+            border-bottom: 1px solid rgba(125, 211, 252, 0.18);
+        }
+
         .header.scrolled {
-            background-color: rgba(15, 23, 42, 0.85);
-            /* rgba of --bg-dark */
-            backdrop-filter: blur(10px);
-            border-bottom: 1px solid var(--border-color);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            background-color: rgba(8, 15, 34, 0.92);
+            backdrop-filter: blur(18px) saturate(160%);
+            -webkit-backdrop-filter: blur(18px) saturate(160%);
+            border-bottom: 1px solid rgba(125, 211, 252, 0.28);
+            box-shadow: 0 10px 34px rgba(2, 6, 23, 0.45);
         }
 
         .header .container {
@@ -248,24 +255,40 @@
             align-items: center;
         }
 
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            flex-shrink: 0;
+        }
+
         .logo img {
-            height: 50px;
+            height: 45px;
             width: auto;
+            display: block;
         }
 
         .nav-links {
             display: flex;
+            align-items: center;
+            gap: 0.35rem;
             list-style: none;
+            margin: 0;
+            padding: 0.35rem;
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.09);
+            border-radius: 999px;
         }
 
         .nav-links a {
-            color: var(--text-primary);
+            color: #dbeafe;
             text-decoration: none;
-            margin: 0 1.25rem;
             font-weight: 600;
+            font-size: 0.95rem;
             position: relative;
-            transition: color 0.3s ease;
-            padding: 0.5rem 0;
+            transition: color 0.25s ease, background 0.25s ease, transform 0.25s ease;
+            padding: 0.55rem 1rem;
+            border-radius: 999px;
+            white-space: nowrap;
         }
 
         .nav-links a::after {
@@ -276,13 +299,20 @@
             bottom: 0;
             left: 50%;
             transform: translateX(-50%);
-            background: linear-gradient(90deg, var(--primary-color), var(--accent-color));
+            background: linear-gradient(90deg, #38bdf8, #818cf8);
             transition: width 0.4s cubic-bezier(0.23, 1, 0.32, 1);
         }
 
-        .nav-links a:hover,
+        .nav-links a:hover {
+            color: #ffffff;
+            background: rgba(56, 189, 248, 0.16);
+            transform: translateY(-1px);
+        }
+
         .nav-links a.active {
-            color: var(--text-primary);
+            color: #ffffff;
+            background: linear-gradient(135deg, #2563eb, #38bdf8);
+            box-shadow: 0 6px 18px rgba(37, 99, 235, 0.45);
         }
 
         .nav-links a:hover::after,
@@ -823,9 +853,13 @@
                 top: 100%;
                 left: 0;
                 width: 100%;
-                background: var(--bg-dark);
+                background: rgba(8, 15, 34, 0.97);
+                backdrop-filter: blur(18px);
                 flex-direction: column;
-                padding: 1rem 0;
+                align-items: stretch;
+                gap: 0.25rem;
+                padding: 1rem;
+                border-radius: 0 0 1rem 1rem;
                 border-bottom: 1px solid var(--border-color);
                 box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
             }
@@ -835,8 +869,13 @@
             }
 
             .nav-links li {
-                margin: 1rem 0;
+                margin: 0;
                 text-align: center;
+            }
+
+            .nav-links a {
+                display: block;
+                padding: 0.8rem 1rem;
             }
 
             .menu-toggle {
@@ -882,10 +921,7 @@
     <header class="header" id="header">
         <div class="container">
             <a href="index.html" class="logo" aria-label="StaxTech Home">
-                <picture>
-                    <source srcset="assets/logo.webp" type="image/webp">
-                    <img src="assets/logo.png" alt="StaxTech Logo" width="150" height="40">
-                </picture>
+                <img src="assets/logo-white.svg" alt="StaxTech" width="156" height="45">
             </a>
             <nav aria-label="Main Navigation">
                 <ul class="nav-links" id="nav-links">
