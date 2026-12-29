@@ -29,3 +29,7 @@
 /tools/calculator  /tools/  301!
 /verifycert-old.html  /verifycert-new.html  301!
 /libstax-privacy.html  /libstax-privacy/  301!
+
+# Fake/duplicate pages removed: generic verified + duplicate verification portal
+/validation/*  /verifycert-new.html  301!
+/server.html  /verifycert-new.html  301!
