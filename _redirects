@@ -33,3 +33,7 @@
 # Fake/duplicate pages removed: generic verified + duplicate verification portal
 /validation/*  /verifycert-new.html  301!
 /server.html  /verifycert-new.html  301!
+
+# Internship apply: saaf URL /apply -> apply form page (URL /apply hi rahega)
+/apply  /apply.html  200
+/apply/  /apply.html  200
